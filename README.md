@@ -37,7 +37,7 @@
 		<h4>Aplicación Directa en el Proyecto</h4>
 		<p>La finalidad de este portal es actuar como un <b></b>agregador y visualizador de servicios de asistencia vehicular</b>, utilizando las capacidades de un SIG para:</p>
 		<ul>
-		    <li><strong>Geocodificación:</strong> Convertir las direcciones de las instituciones (talleres, grúas, hospitales) en coordenadas geográficas (latitud y longitud).</li>
+		    <li><strong>Geocodificación:</strong> Convertir las direcciones de las instituciones (talleres, grúas, etc) en coordenadas geográficas (latitud y longitud).</li>
 		    <li><strong>Análisis de Proximidad:</strong> Calcular la distancia real entre la ubicación actual del conductor y las instituciones registradas.</li>
 		    <li><strong>Visualización Espacial:</strong> Mostrar los puntos de servicio disponibles en un mapa interactivo (cerca del usuario), brindando asistencia rápida y eficiente al conductor en apuros.</li>
 		</ul>
