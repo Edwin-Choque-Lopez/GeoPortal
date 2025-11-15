@@ -9,7 +9,7 @@
 <hr>
 <table width="100%">
     <tr>
-        <td width="70%" valign="top">
+        <td width="60%" valign="top">
             <h2>GUÍA DE INSTALACIÓN</h2>
             <h3>1. Crear y Activar el Entorno Virtual</h3>
             <p>Para asegurar el aislamiento de dependencias:</p>
@@ -30,7 +30,7 @@
             <p>Para volver al ambiente global del sistema:</p>
             <pre><code>(venv) ❯ deactivate</code></pre>
         </td>
-        <td width="30%" valign="top" align="justify">
+        <td width="40%" valign="top" align="justify">
             <img src="https://www.ayuware.es/blog/wp-content/uploads/2022/01/para-que-sirve-el-sistema-de-informacion-geografica-1200x900.jpg" alt="Imagen
               representativa de Sistemas de Información Geográfica (GIS)" width="100%">
               <p>Un SIG es una herramienta que captura, almacena, analiza y gestiona datos de todo tipo referenciados a la superficie terrestre (datos geográficos). En la vida cotidiana, los SIG son la base de aplicaciones de navegación (Google Maps, Waze), servicios de localización de negocios y análisis de rutas.</p>
