@@ -1,0 +1,26 @@
+# Archivo .gitignore para Proyectos Django
+
+# 1. Entorno Virtual (¡Lo más importante!)
+# Ignora el directorio de tu entorno virtual, no debe subirse jamás.
+venv/
+
+# 2. Archivos Generados por Django/Python
+# Base de datos local de desarrollo (SQLite)
+db.sqlite3
+
+# Bytecode de Python (archivos de caché)
+__pycache__/
+*.pyc
+
+# Archivos de logs
+*.log
+
+# 3. Datos Sensibles
+# Si vas a usar variables de entorno (¡recomendado!), ignora el archivo .env
+.env
+.local
+
+# 4. Archivos de IDEs (Opcional)
+# Si usas VS Code, PyCharm, etc.
+.vscode/
+.idea/
